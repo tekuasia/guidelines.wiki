@@ -1,1 +1,1 @@
-Welcome to the guidelines wiki!
+These guidelines are aimed to cover as detailed as possible every aspects of development and operations within Teku organization. Some of them can be goot, but not best pratices, just simply considered as our good taste of doing things, in the Teku's way, relected Teku ideas, visions, philosophies and ideologies.
