@@ -6,7 +6,7 @@ These guidelines are aimed to cover as detailed as possible every aspects of dev
 Some of them can be consider good, but not best practices, just simply our taste of doing things, in `the Teku's way` to make [healthy products](#healthy-products), relecting Teku visions and ideologies.
 
 ## Table of contents:
-  - [1. Codebase](1.Codebase)
+  - [1. Codebase](wiki/1.Codebase)
 
 ## Glossaries
 
