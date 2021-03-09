@@ -21,14 +21,13 @@ A good code base should be cross-platform, minimized the gaps / differences betw
 A good code should also selectively following good standards and be "clean" (easy to read and maintain) to a average of the development team as well.
 
 For that we often get started with some popular tools:
-- `.editorconfig` to share common styles for files (like idents, format ...)
-- `.gitattributes` to set line-ending for files
+- `.editorconfig`, `.gitattributes`
 - Docker (https://docs.docker.com/get-docker/) to containerize and share setup among development team, between local and other product environments
 - Code standards (For example `standard`, `eslint` for JS, PSR for PHP...)
 - Structure standards:
     - For example `monorepo` to setup codebase
     - Selectively pick some rules from https://jsonapi.org/, https://developers.google.com/search-ads/v2/standard-error-responses for hypermedia API systems
-    - MVC, gRPC ... and a wild range of other boilerplates in the wild
+    - MVC, gRPC ... and a wide range of other boilerplates in the wild
 
 A good code base should also be documented on how to setup, quick start guides for the next developers.
 ### Healthy products: 
