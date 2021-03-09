@@ -16,7 +16,7 @@ We prefer concise over simple. The solutions should be effective to solve its ve
 
 The solutions should be easy to setup, applied and integrated to targeted products.
 
-### Good code base: 
+### Good codebase: 
 
 A good code base should be cross-platform, minimized the gaps / differences between operation systems within the development team or product environments. 
 
